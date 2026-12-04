@@ -1,0 +1,172 @@
+{
+  "details": {
+    "avenue_of_stars": {
+      "photo": {"file": "avenue-of-stars.jpg", "author": "Alexkom000", "license": "CC BY 4.0", "source_url": "https://commons.wikimedia.org/wiki/File:2024-12-27_Statue_of_Bruce_Lee_at_Avenue_of_Stars%2C_Hong_Kong.jpg", "license_url": "https://creativecommons.org/licenses/by/4.0/", "align_top": true},
+      "title": {"zh_Hans": "星光大道", "zh_Hant": "星光大道"},
+      "address": {"en": "Tsim Sha Tsui waterfront, Kowloon", "zh_Hans": "九龙尖沙咀海滨", "zh_Hant": "九龍尖沙咀海濱"},
+      "description": {
+        "en": "The waterfront walk celebrates Hong Kong cinema. Look for filmmakers’ handprints along the railings and statues of Bruce Lee and Anita Mui, with the Hong Kong Island skyline across the harbour.",
+        "zh_Hans": "这段海滨步道向香港电影致敬。沿栏杆可以找到影人的手印，近距离看李小龙和梅艳芳铜像，也能隔着维港欣赏港岛天际线。",
+        "zh_Hant": "這段海濱步道向香港電影致敬。沿欄杆可以找到影人的手印，近距離看李小龍和梅艷芳銅像，也能隔着維港欣賞港島天際線。"
+      },
+      "hours": "24hrs",
+      "source_url": "https://www.discoverhongkong.com/eng/place-to-go/attractions/avenue-of-stars.html",
+      "hours_url": "https://www.lcsd.gov.hk/clpss/en/webApp/PhoneAddress.do"
+    },
+    "clock_tower": {
+      "photo": {"file": "clock-tower.jpg", "author": "-jkb-", "license": "CC BY-SA 3.0", "source_url": "https://commons.wikimedia.org/wiki/File:Clock_Tower_in_Tsim_Sha_Tsui.jpg", "license_url": "https://creativecommons.org/licenses/by-sa/3.0/", "align_top": true},
+      "title": {"zh_Hans": "尖沙咀钟楼", "zh_Hant": "尖沙咀鐘樓"},
+      "address": {"en": "Near the Star Ferry Pier, Tsim Sha Tsui, Kowloon", "zh_Hans": "九龙尖沙咀天星码头旁", "zh_Hant": "九龍尖沙咀天星碼頭旁"},
+      "description": {
+        "en": "Built in 1915, this 44-metre red-brick and granite tower is a surviving part of the former Kowloon–Canton Railway terminus. It stands next to the Star Ferry Pier on the Kowloon waterfront.",
+        "zh_Hans": "这座 44 米高的红砖和花岗岩钟楼建于 1915 年，是旧九广铁路九龙总站留下的建筑，位于尖沙咀天星码头旁。",
+        "zh_Hant": "這座 44 米高的紅磚和花崗岩鐘樓建於 1915 年，是舊九廣鐵路九龍總站留下的建築，位於尖沙咀天星碼頭旁。"
+      },
+      "hours": "24hrs",
+      "source_url": "https://www.amo.gov.hk/en/historic-buildings/monuments/kowloon/monuments_43/index.html"
+    },
+    "golden_bauhinia_square_and_hong_kong_convention_and_exhibition_centre": {
+      "photo": {"file": "golden-bauhinia-square.jpg", "author": "Bernard Spragg. NZ", "license": "CC0 1.0", "source_url": "https://commons.wikimedia.org/wiki/File:Golden_Bauhinia_Square._Hong_Kong._%2816034131277%29.jpg", "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"},
+      "title": {"en": "Golden Bauhinia Square & HKCEC", "zh_Hans": "金紫荆广场及香港会议展览中心", "zh_Hant": "金紫荊廣場及香港會議展覽中心"},
+      "address": {"en": "Expo Drive East, Wan Chai", "zh_Hans": "湾仔博览道东", "zh_Hant": "灣仔博覽道東"},
+      "description": {
+        "en": "On the Wan Chai waterfront, the golden bauhinia sculpture commemorates the 1997 handover. Next door, the Hong Kong Convention and Exhibition Centre has a distinctive seabird-shaped roof and hosts exhibitions, conferences and concerts.",
+        "zh_Hans": "湾仔海滨的金紫荆雕塑纪念 1997 年香港回归。旁边的香港会议展览中心以海鸟展翅造型的屋顶为特色，经常举办展览、会议和演唱会。",
+        "zh_Hant": "灣仔海濱的金紫荊雕塑紀念 1997 年香港回歸。旁邊的香港會議展覽中心以海鳥展翅造型的屋頂為特色，經常舉辦展覽、會議和演唱會。"
+      },
+      "hours": {
+        "en": "Golden Bauhinia Square：24hrs\nHKCEC Visitor Centre：08:00–19:00\nHKCEC exhibitions：By event",
+        "zh_Hans": "金紫荆广场：24hrs\n会展中心旅客咨询中心：08:00–19:00\n会展中心展览：按活动排期",
+        "zh_Hant": "金紫荊廣場：24hrs\n會展中心旅客諮詢中心：08:00–19:00\n會展中心展覽：按活動排期"
+      },
+      "source_url": "https://www.hkcec.com/en/node/16",
+      "hours_url": "https://www.hkcec.com/en/node/1487"
+    },
+    "hong_kong_disneyland_resort": {
+      "photo": {"file": "hong-kong-disneyland.jpg", "author": "Ashwin Kumar", "license": "CC BY-SA 2.0", "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Disneyland_Castle.jpg", "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"},
+      "title": {"zh_Hans": "香港迪士尼乐园度假区", "zh_Hant": "香港迪士尼樂園度假區"},
+      "address": {"en": "Hong Kong Disneyland Resort, Lantau Island", "zh_Hans": "大屿山竹篙湾", "zh_Hant": "大嶼山竹篙灣"},
+      "description": {
+        "en": "Visit the Castle of Magical Dreams and World of Frozen at this Disney resort on Lantau Island. The daily programme helps you plan rides, parades and evening shows.",
+        "zh_Hans": "乐园位于大屿山竹篙湾。可以逛魔雪奇缘世界、在奇妙梦想城堡前拍照，再按当天节目表安排游乐设施、巡游和夜间演出。",
+        "zh_Hant": "樂園位於大嶼山竹篙灣。可以逛魔雪奇緣世界、在奇妙夢想城堡前拍照，再按當天節目表安排遊樂設施、巡遊和夜間演出。"
+      },
+      "hours": {
+        "en": "Mon–Fri：10:30–20:30\nSat–Sun：10:30–21:30",
+        "zh_Hans": "周一至周五：约 10:30–20:30\n周六至周日：约 10:30–21:30",
+        "zh_Hant": "週一至週五：約 10:30–20:30\n週六至週日：約 10:30–21:30"
+      },
+      "source_url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-hong-kong-disneyland.html",
+      "hours_url": {"en": "https://www.hongkongdisneyland.com/en-hk/calendars/day/", "zh_Hans": "https://www.hongkongdisneyland.com/zh-cn/calendars/day/", "zh_Hant": "https://www.hongkongdisneyland.com/zh-hk/calendars/day/"}
+    },
+    "ladies_market": {
+      "photo": {"file": "ladies-market.jpg", "author": "© BrokenSphere / Wikimedia Commons", "license": "CC BY-SA 3.0", "source_url": "https://commons.wikimedia.org/wiki/File:Ladies%27_Market_at_night.JPG", "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"},
+      "title": {"zh_Hans": "女人街", "zh_Hant": "女人街"},
+      "address": {"en": "Tung Choi Street, Mong Kok, Kowloon", "zh_Hans": "九龙旺角通菜街", "zh_Hant": "九龍旺角通菜街"},
+      "description": {
+        "en": "This open-air market on Tung Choi Street in Mong Kok is lined with stalls selling clothing, accessories and souvenirs. The main stretch runs between Argyle Street and Dundas Street.",
+        "zh_Hans": "旺角通菜街的露天市集，以服装、配饰和纪念品摊档为主，主要摊区位于亚皆老街与登打士街之间。",
+        "zh_Hant": "旺角通菜街的露天市集，以服裝、配飾和紀念品攤檔為主，主要攤區位於亞皆老街與登打士街之間。"
+      },
+      "hours": "12:00–23:00",
+      "source_url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-ladies-market.html",
+      "hours_url": "https://www.fehd.gov.hk/tc_chi/pleasant_environment/hawker/hawker_locations.html"
+    },
+    "lan_kwai_fong": {
+      "photo": {"file": "lan-kwai-fong.jpg", "author": "(WT-en) Jpatokal at English Wikivoyage", "license": "CC BY-SA 3.0", "source_url": "https://commons.wikimedia.org/wiki/File:LanKwaiFong_Night.JPG", "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"},
+      "title": {"zh_Hans": "兰桂坊", "zh_Hant": "蘭桂坊"},
+      "address": {"en": "Lan Kwai Fong, Central, Hong Kong Island", "zh_Hans": "香港岛中环兰桂坊", "zh_Hant": "香港島中環蘭桂坊"},
+      "description": {
+        "en": "Restaurants, bars and clubs cluster in the narrow streets of this Central nightlife district. It is a lively stop for dinner or a drink in the evening.",
+        "zh_Hans": "中环这个夜生活街区的窄巷里聚集着餐厅、酒吧和夜店，傍晚后适合来吃饭或喝一杯。",
+        "zh_Hant": "中環這個夜生活街區的窄巷裏聚集着餐廳、酒吧和夜店，傍晚後適合來吃飯或喝一杯。"
+      },
+      "hours": {
+        "en": "24hrs (public streets)",
+        "zh_Hans": "24hrs（街区）",
+        "zh_Hant": "24hrs（街區）"
+      },
+      "source_url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-lan-kwai-fong.html"
+    },
+    "ocean_park_hong_kong": {
+      "photo": {"file": "ocean-park-hong-kong.jpg", "author": "LN9267", "license": "CC BY-SA 4.0", "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_Park_Cable_Car_22-06-2025%283%29.jpg", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"},
+      "title": {"zh_Hans": "香港海洋公园", "zh_Hant": "香港海洋公園"},
+      "address": {"en": "Wong Chuk Hang, Hong Kong Island", "zh_Hans": "香港岛黄竹坑", "zh_Hant": "香港島黃竹坑"},
+      "description": {
+        "en": "The Waterfront and Summit areas are linked by a cable car. You can see giant pandas and marine life at the Grand Aquarium, or head uphill for the rides.",
+        "zh_Hans": "黄竹坑的海洋公园分为海滨乐园和高峰乐园，两区有登山缆车相连。可以看大熊猫，到海洋奇观观赏海洋生物，也能上山体验机动游戏。",
+        "zh_Hant": "黃竹坑的海洋公園分為海濱樂園和高峰樂園，兩區有登山纜車相連。可以看大熊貓，到海洋奇觀觀賞海洋生物，也能上山體驗機動遊戲。"
+      },
+      "hours": {
+        "en": "Usually 10:00–18:30",
+        "zh_Hans": "通常 10:00–18:30",
+        "zh_Hant": "通常 10:00–18:30"
+      },
+      "source_url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-ocean-park-hong-kong.html",
+      "hours_url": "https://www.oceanpark.com.hk/en/park-information/park-calendar-month?language=en"
+    },
+    "temple_street_night_market": {
+      "photo": {"file": "temple-street-night-market.jpg", "author": "Daniel Case", "license": "CC BY-SA 3.0", "source_url": "https://commons.wikimedia.org/wiki/File:Temple_Street_Night_Market%2C_Kowloon%2C_Hong_Kong.jpg", "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"},
+      "title": {"zh_Hans": "庙街夜市", "zh_Hant": "廟街夜市"},
+      "address": {"en": "Temple Street, Jordan and Yau Ma Tei, Kowloon", "zh_Hans": "九龙佐敦及油麻地庙街", "zh_Hant": "九龍佐敦及油麻地廟街"},
+      "description": {
+        "en": "The open-air market on Temple Street comes alive after dark. Browse souvenir stalls or try street snacks and local dishes around Jordan and Yau Ma Tei.",
+        "zh_Hans": "入夜后，佐敦和油麻地一带的庙街逐渐热闹。可以逛纪念品摊档，也可以沿街尝小吃和地道菜。",
+        "zh_Hant": "入夜後，佐敦和油麻地一帶的廟街逐漸熱鬧。可以逛紀念品攤檔，也可以沿街嚐小吃和地道菜。"
+      },
+      "hours": "14:00–23:00",
+      "source_url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-temple-street-night-market.html",
+      "hours_url": "https://www.fehd.gov.hk/tc_chi/pleasant_environment/hawker/hawker_locations.html"
+    },
+    "the_peak": {
+      "photo": {"file": "the-peak.jpg", "author": "PrzemekJaczewski", "license": "CC BY 3.0", "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Night_Skyline_from_Lugard_Road.jpg", "license_url": "https://creativecommons.org/licenses/by/3.0/"},
+      "title": {"zh_Hans": "太平山顶", "zh_Hant": "太平山頂"},
+      "address": {"en": "The Peak, Hong Kong Island", "zh_Hans": "香港岛太平山顶", "zh_Hant": "香港島太平山頂"},
+      "description": {
+        "en": "Lugard Road’s viewpoints look out over Victoria Harbour and the Kowloon skyline. Take the Peak Tram up from Central, then try the roughly 3.5-kilometre Peak Circle Walk.",
+        "zh_Hans": "从卢吉道一带可以俯瞰维港和九龙天际线。可从中环搭山顶缆车上山，再沿约 3.5 公里的环回步道散步。",
+        "zh_Hant": "從盧吉道一帶可以俯瞰維港和九龍天際線。可從中環搭山頂纜車上山，再沿約 3.5 公里的環迴步道散步。"
+      },
+      "hours": {
+        "en": "Peak Tram：07:30–23:00\nSky Terrace 428：08:30–22:00",
+        "zh_Hans": "山顶缆车：07:30–23:00\n摩天台 428：08:30–22:00",
+        "zh_Hant": "山頂纜車：07:30–23:00\n摩天台 428：08:30–22:00"
+      },
+      "source_url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-peak-circle-walk.html",
+      "hours_url": "https://www.thepeak.com.hk/zh-hans/the-peak-experience"
+    },
+    "tsim_sha_tsui_promenade": {
+      "photo": {"file": "tsim-sha-tsui-promenade.jpg", "author": "Ceeseven", "license": "CC BY-SA 3.0", "source_url": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Promenade_with_Victoria_Harbour_view.jpg", "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"},
+      "title": {"zh_Hans": "尖沙咀海滨长廊", "zh_Hant": "尖沙咀海濱長廊"},
+      "address": {"en": "Tsim Sha Tsui waterfront, Kowloon", "zh_Hans": "九龙尖沙咀海滨", "zh_Hant": "九龍尖沙咀海濱"},
+      "description": {
+        "en": "Walk east along this Kowloon waterfront route from the Star Ferry Pier, passing the Clock Tower, the Hong Kong Museum of Art and the Avenue of Stars. The promenade faces Hong Kong Island across the harbour.",
+        "zh_Hans": "从天星码头沿九龙海滨向东走，会经过钟楼、香港艺术馆和星光大道。长廊与港岛隔海相望，适合散步和看夜景。",
+        "zh_Hant": "從天星碼頭沿九龍海濱向東走，會經過鐘樓、香港藝術館和星光大道。長廊與港島隔海相望，適合散步和看夜景。"
+      },
+      "hours": "24hrs",
+      "source_url": "https://www.discoverhongkong.com/eng/attractions/top-things-to-see-and-do-around-tsim-sha-tsui-promenade.html",
+      "hours_url": "https://www.lcsd.gov.hk/clpss/en/webApp/PhoneAddress.do"
+    }
+  },
+  "map_only": [
+    {
+      "id": "victoria_harbour",
+      "photo": {"file": "victoria-harbour.jpg", "author": "LN9267", "license": "CC BY-SA 4.0", "source_url": "https://commons.wikimedia.org/wiki/File:East_Coast_Park_Precinct%2C_Fortress_Hill_07-01-2023%285%29.jpg", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"},
+      "name_en": "Victoria Harbour (East Coast Park viewpoint)",
+      "title": {"zh_Hans": "维多利亚港（东岸公园观景点）", "zh_Hant": "維多利亞港（東岸公園觀景點）"},
+      "lat": 22.287875,
+      "lon": 114.189194,
+      "category": "waterfront",
+      "address": {"en": "East Coast Park Precinct, Watson Road, Fortress Hill", "zh_Hans": "炮台山屈臣道东岸公园主题区", "zh_Hant": "炮台山屈臣道東岸公園主題區"},
+      "description": {
+        "en": "Victoria Harbour is a natural deep-water harbour between Hong Kong Island and Kowloon. This map pin is at East Coast Park, where a waterfront path leads out to a breakwater with views across the harbour.",
+        "zh_Hans": "维港是香港岛与九龙之间的天然深水港。图钉位于炮台山的东岸公园，沿海滨步道可走到防波堤，眺望海港和对岸天际线。",
+        "zh_Hant": "維港是香港島與九龍之間的天然深水港。圖釘位於炮台山的東岸公園，沿海濱步道可走到防波堤，眺望海港和對岸天際線。"
+      },
+      "hours": "24hrs",
+      "source_url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-victoria-harbour.html",
+      "hours_url": "https://www.hfc.org.hk/en/hss/east-coast-park-precinct-north-point"
+    }
+  ]
+}

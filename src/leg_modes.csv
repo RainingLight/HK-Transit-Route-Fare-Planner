@@ -1,0 +1,101 @@
+from,to,minutes,modes
+Avenue of Stars,Avenue of Stars,0.0,
+Avenue of Stars,Clock Tower,6.8,WALK
+Avenue of Stars,Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),31.3,FERRY
+Avenue of Stars,Hong Kong Disneyland Resort,999.0,
+Avenue of Stars,Ladies' Market,43.7,WALK
+Avenue of Stars,Lan Kwai Fong,32.2,SUBWAY
+Avenue of Stars,Ocean Park Hong Kong,35.4,SUBWAY
+Avenue of Stars,Temple Street Night Market,27.1,WALK
+Avenue of Stars,The Peak,60.4,SUBWAY
+Avenue of Stars,Tsim Sha Tsui Promenade,5.9,WALK
+Clock Tower,Avenue of Stars,6.8,WALK
+Clock Tower,Clock Tower,0.0,
+Clock Tower,Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),24.6,FERRY
+Clock Tower,Hong Kong Disneyland Resort,89.7,BUS
+Clock Tower,Ladies' Market,43.0,WALK
+Clock Tower,Lan Kwai Fong,32.4,SUBWAY
+Clock Tower,Ocean Park Hong Kong,35.6,SUBWAY
+Clock Tower,Temple Street Night Market,23.6,WALK
+Clock Tower,The Peak,999.0,
+Clock Tower,Tsim Sha Tsui Promenade,12.6,WALK
+Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),Avenue of Stars,31.3,FERRY
+Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),Clock Tower,24.6,FERRY
+Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),0.0,
+Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),Hong Kong Disneyland Resort,98.2,BUS+SUBWAY
+Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),Ladies' Market,33.9,SUBWAY
+Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),Lan Kwai Fong,30.9,WALK
+Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),Ocean Park Hong Kong,85.1,WALK
+Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),Temple Street Night Market,38.3,BUS
+Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),The Peak,56.8,WALK
+Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),Tsim Sha Tsui Promenade,18.6,FERRY
+Hong Kong Disneyland Resort,Avenue of Stars,999.0,
+Hong Kong Disneyland Resort,Clock Tower,999.0,
+Hong Kong Disneyland Resort,Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),88.4,BUS
+Hong Kong Disneyland Resort,Hong Kong Disneyland Resort,0.0,
+Hong Kong Disneyland Resort,Ladies' Market,70.3,BUS
+Hong Kong Disneyland Resort,Lan Kwai Fong,78.2,BUS
+Hong Kong Disneyland Resort,Ocean Park Hong Kong,91.9,BUS
+Hong Kong Disneyland Resort,Temple Street Night Market,62.3,BUS
+Hong Kong Disneyland Resort,The Peak,999.0,
+Hong Kong Disneyland Resort,Tsim Sha Tsui Promenade,999.0,
+Ladies' Market,Avenue of Stars,43.7,WALK
+Ladies' Market,Clock Tower,43.0,WALK
+Ladies' Market,Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),34.0,SUBWAY
+Ladies' Market,Hong Kong Disneyland Resort,999.0,
+Ladies' Market,Ladies' Market,0.0,
+Ladies' Market,Lan Kwai Fong,35.5,SUBWAY
+Ladies' Market,Ocean Park Hong Kong,38.7,SUBWAY
+Ladies' Market,Temple Street Night Market,19.3,WALK
+Ladies' Market,The Peak,64.8,FUNICULAR+SUBWAY
+Ladies' Market,Tsim Sha Tsui Promenade,44.3,WALK
+Lan Kwai Fong,Avenue of Stars,31.2,SUBWAY
+Lan Kwai Fong,Clock Tower,31.4,SUBWAY
+Lan Kwai Fong,Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),30.9,WALK
+Lan Kwai Fong,Hong Kong Disneyland Resort,78.5,BUS
+Lan Kwai Fong,Ladies' Market,34.5,SUBWAY
+Lan Kwai Fong,Lan Kwai Fong,0.0,
+Lan Kwai Fong,Ocean Park Hong Kong,30.4,SUBWAY
+Lan Kwai Fong,Temple Street Night Market,29.6,SUBWAY
+Lan Kwai Fong,The Peak,29.7,WALK
+Lan Kwai Fong,Tsim Sha Tsui Promenade,31.7,SUBWAY
+Ocean Park Hong Kong,Avenue of Stars,36.4,SUBWAY
+Ocean Park Hong Kong,Clock Tower,36.6,SUBWAY
+Ocean Park Hong Kong,Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),33.5,SUBWAY
+Ocean Park Hong Kong,Hong Kong Disneyland Resort,999.0,
+Ocean Park Hong Kong,Ladies' Market,39.7,SUBWAY
+Ocean Park Hong Kong,Lan Kwai Fong,31.4,SUBWAY
+Ocean Park Hong Kong,Ocean Park Hong Kong,0.0,
+Ocean Park Hong Kong,Temple Street Night Market,34.8,SUBWAY
+Ocean Park Hong Kong,The Peak,80.4,WALK
+Ocean Park Hong Kong,Tsim Sha Tsui Promenade,36.9,SUBWAY
+Temple Street Night Market,Avenue of Stars,27.1,WALK
+Temple Street Night Market,Clock Tower,23.6,WALK
+Temple Street Night Market,Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),38.8,SUBWAY
+Temple Street Night Market,Hong Kong Disneyland Resort,76.8,BUS
+Temple Street Night Market,Ladies' Market,19.3,WALK
+Temple Street Night Market,Lan Kwai Fong,30.6,SUBWAY
+Temple Street Night Market,Ocean Park Hong Kong,33.8,SUBWAY
+Temple Street Night Market,Temple Street Night Market,0.0,
+Temple Street Night Market,The Peak,58.8,SUBWAY
+Temple Street Night Market,Tsim Sha Tsui Promenade,29.0,WALK
+The Peak,Avenue of Stars,55.0,BUS+SUBWAY
+The Peak,Clock Tower,55.1,BUS+SUBWAY
+The Peak,Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),56.8,WALK
+The Peak,Hong Kong Disneyland Resort,999.0,
+The Peak,Ladies' Market,58.2,BUS+SUBWAY
+The Peak,Lan Kwai Fong,29.7,WALK
+The Peak,Ocean Park Hong Kong,80.3,WALK
+The Peak,Temple Street Night Market,53.3,BUS+SUBWAY
+The Peak,The Peak,0.0,
+The Peak,Tsim Sha Tsui Promenade,55.5,BUS+SUBWAY
+Tsim Sha Tsui Promenade,Avenue of Stars,5.9,WALK
+Tsim Sha Tsui Promenade,Clock Tower,12.3,WALK
+Tsim Sha Tsui Promenade,Golden Bauhinia Square (and Hong Kong Convention and Exhibition Centre),999.0,
+Tsim Sha Tsui Promenade,Hong Kong Disneyland Resort,999.0,
+Tsim Sha Tsui Promenade,Ladies' Market,44.7,WALK
+Tsim Sha Tsui Promenade,Lan Kwai Fong,33.2,SUBWAY
+Tsim Sha Tsui Promenade,Ocean Park Hong Kong,36.4,SUBWAY
+Tsim Sha Tsui Promenade,Temple Street Night Market,29.4,WALK
+Tsim Sha Tsui Promenade,The Peak,61.3,SUBWAY
+Tsim Sha Tsui Promenade,Tsim Sha Tsui Promenade,0.0,
